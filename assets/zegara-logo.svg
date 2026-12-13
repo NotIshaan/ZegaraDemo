@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="ZEGARA Real Estate">
+  <g fill="none" stroke="#C5A467" stroke-width="1.5">
+    <rect x="2" y="6" width="36" height="36" />
+    <path d="M11 15h18L11 33h18" stroke-linecap="square" stroke-linejoin="miter" />
+  </g>
+  <text x="52" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="25" font-weight="600" letter-spacing="5" fill="currentColor">ZEGARA</text>
+</svg>
